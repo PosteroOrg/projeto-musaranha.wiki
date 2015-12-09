@@ -1,5 +1,3 @@
-#Requisitos
-
 ##1 Gerenciamento de Clientes
 O sistema deverá permitir cadastrar, atualizar e excluir Clientes além de oferecer listagem. 
 
